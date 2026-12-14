@@ -11,8 +11,8 @@ A Power BI analysis of 500 customers by demographics, region, occupation, income
 - **Engineers are the largest customer group**, but **Traders earn the most** on average, so income alone does not explain who becomes a customer.
 
 ## 🛠Tools
-```Power BI``` (Power Query, DAX, data visualisation) and
-```Excel``` (initial data inspection).
+- ```Power BI``` (Power Query, DAX, data visualisation)
+- ```Excel``` (initial data inspection)
 
 ## ❓Business Problem
 A customer base can look stable while growth quietly stalls. This project profiles the customers and answers three questions for the business:
@@ -35,7 +35,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 * **Source:** Customer Segmentation Dataset, 500 customer records with join dates from 2015 to 2025. Add the source link here.
 * **Fields:** `CustomerID`, `Name, Gender`, `Age`, `Region`, `Occupation`, `Income`, `Customer_Segment` and `Join_Date`, plus the three columns created above.
 
-## Business questions answered
+## Business Questions Answered
 - How has customer growth changed over time?
 - Which region has the most customers?
 - What are the main customer segments?
@@ -43,43 +43,20 @@ A customer base can look stable while growth quietly stalls. This project profil
 - What are the average income and tenure?
 - Which occupations make up most of the base, and how does income compare across them?
 
+## 📈Key Analytical Findings
+|S/N|         **Area**         |                                          **Result**                                          |
+|:-:|:-------------------------|:---------------------------------------------------------------------------------------------|
+| 1 | **Customer profile**     | Average age 46.28, tenure 4.96 years, income $114,400                                        |
+| 2 | **Gender**               | Balanced: 51.2% male, 48.8% female                                                           |
+| 3 | **Segments**             | Retail 57.2%, Corporate 33.8%, Private 9%                                                    |
+| 4 | **Growth trend**         | Acquisition peaked around 2019-2020, then declined every year to 2025                        |
+| 5 | **Regions**              | South leads, then East and North. West is lowest, with the same segment mix as the others    |
+| 6 | **Age**                  | Adults and Young Adults make up most customers                                               |
+| 7 | **Occupation vs income** | Engineers are the largest group. Traders have the highest average income but fewer customers |
 
-## 🛠Tools & Technologies Used
-- Microsoft Power BI (Power Query, DAX, Data Visualization)
-- Microsoft Excel (Initial data inspection and validation)
 
-## 🧹Data Cleaning (Power Query)
-- Removed duplicate records
-- Handled missing or inconsistent values
-- Corrected data types (e.g., dates, numeric fields)
-- Renamed and reordered columns for consistency
 
-## 🔧 Data Transformation (Power Query)
-- Year – Extracted from Join_Date
-- Tenure – Calculated as number of years as a customer
-- Age Group – Categorised into Youth, Young Adult, Adult, and Senior
 
-## 📈Key Trends Discovered
-### 1. Customer Profile (Age, Income, Tenure):
-The average customer is 46.28 years old, with an average tenure of 4.96 years and an average income of $114,400. This defines a middle-aged, financially stable, and moderately long-tenured customer base, indicating a mature and established portfolio.
-
-### 2. Gender Distribution:
-The customer base is nearly balanced, with **51.2%** Male and **48.8%** Female, showing no significant gender bias and broad demographic coverage.
-
-### 3. Customer Segment Distribution:
-The Retail segment dominates **(57.2%),** followed by Corporate **(33.8%),** while Private customers represent only **9%.** This low Private share is consistent across all regions, suggesting a structural segmentation or positioning gap rather than a regional issue.
-
-### 4. Customer Growth Trend:
-Customer acquisition peaked around 2019–2020, followed by a consistent five-year decline through 2025, indicating a sustained acquisition challenge rather than a temporary fluctuation.
-
-### 5. Regional Performance:
-The South region leads in customer count, followed by East and North, while the West region consistently underperforms. However, segment distribution remains uniform across regions, confirming that the gap is driven by volume (acquisition) rather than customer type or fit.
-
-### 6. Age Distribution:
-Adults and Young Adults dominate the customer base, reinforcing that the business primarily serves mid-career professionals.
-
-### 7. Occupational Behaviour vs Income:
-Engineers represent the largest customer group by volume, while Traders record the highest average income. This indicates that income is not the primary driver of engagement, and suggests a stronger alignment between product usage and the professional context of Engineers rather than purchasing power alone.
 
 ## 📈 Trends and Behavioural Patterns
 Customer acquisition **increased** steadily through the **mid-to-late 2010s,** **peaking** around **2019–2020,** before entering a **continuous five-year decline.** A single-year dip can reflect external disruption. However, a five-year downward trend indicates a structural acquisition challenge that requires deliberate intervention. While retention remains stable (supported by an average tenure of 4.96 years), weakening acquisition signals a structural issue in customer growth. 
