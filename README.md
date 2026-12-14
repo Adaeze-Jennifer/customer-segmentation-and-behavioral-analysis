@@ -22,7 +22,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 
 ## 🔍Project scope & methodology
 |         **Step**        |                                                                            **Details**                                                                           |
-|:-----------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|:------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Business&nbsp;case**     | Understand the customer base well enough to target marketing, improve retention and restart customer growth.                                                     |
 | **Stakeholders**        | Marketing (segment targeting and campaigns), Sales / Acquisition (regional growth), and Product / Strategy (offer design for underrepresented segments).         |
 | **Measurement&nbsp;plan**| Track total customers, average age, average tenure and average income, plus customer counts by join year, region, segment, gender, age group and occupation.     |
