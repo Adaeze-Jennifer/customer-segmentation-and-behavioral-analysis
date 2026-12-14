@@ -1,4 +1,4 @@
-# 📊 Customer Segmentation and Behavioral Analysis | Power BI
+# Customer Segmentation and Behavioral Analysis | Power BI📊 
 A Power BI analysis of 500 customers by demographics, region, occupation, income and tenure, built to show who the customers are, where growth is slowing and which segments to target.
 
 ![Dashboard](images/dashboard_screenshot.png)
@@ -80,6 +80,6 @@ A customer base can look stable while growth quietly stalls. This project profil
 | 2 | [**customer_segmentation.pbix)**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix)         | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
 | 3 |[**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) | Screenshot of the final Power BI Dashboard                                         |
 
-## Project Notebook 
-- [**View Full Repository**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/tree/main) – Full documentation, insights, and project breakdown.
-- [_Back to Top_](#-customer-segmentation-and-behavioral_analysis--power-bi) - Project Overview and Documentation.
+[View Full Repository](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/tree/main)
+  
+[_Back to Top_](#top)
