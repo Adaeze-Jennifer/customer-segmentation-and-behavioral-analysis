@@ -1,5 +1,20 @@
 # 📊 Customer Segmentation and Behavioural Analysis Report | Power BI
-This project presents a customer segmentation and behavioural analysis conducted to better understand customer profiles and support data-driven marketing decisions. Using a dataset of 500 customers collected in 2025, the analysis explores demographics, regional distribution, tenure, income levels, and professional characteristics to generate actionable insights for retention and targeting strategies.
+A Power BI analysis of 500 customers by demographics, region, occupation, income and tenure, built to show who the customers are, where growth is slowing and which segments to target.
+
+![Dashboard](images/dashboard_screenshot.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 🔍Overview
 The dataset contains 500 customer records spanning demographics, income, region, occupation, tenure, and segment classification. Data preparation was carried out in Power Query and included cleaning, transformation, and feature engineering. Three calculated columns (Year, Tenure, and Age Group) were created to support deeper analysis, alongside four DAX measures used for KPIs:
@@ -13,7 +28,7 @@ A Power BI dashboard was developed with seven interactive visualisations across 
 ## 📊 Dashboard Preview
 A high-level overview of customer segmentation insights across key dimensions.
 
-![Dashboard](images/dashboard_screenshot.png)
+
 
 ## 📌Objectives
 - Analyse customer data and uncover patterns in demographics, income, tenure, and professional profiles
