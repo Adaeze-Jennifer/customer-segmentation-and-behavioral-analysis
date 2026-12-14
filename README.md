@@ -1,7 +1,7 @@
 # Customer Segmentation and Behavioral Analysis | Power BI📊 
 A Power BI analysis of 500 customers by demographics, region, occupation, income and tenure, built to show who the customers are, where growth is slowing and which segments to target.
 
-![Dashboard](images/dashboard_screenshot.png)
+![Dashboard](images/customer_segmentation_dashboard.png)
 
 ## 📌Highlights
 - **Customer profile:** average age **46.28,** average tenure **4.96 years,** average income **$114,400,** a mature and established base.
