@@ -74,7 +74,11 @@ A customer base can look stable while growth quietly stalls. This project profil
 - Slicers for Region, Gender, Customer Segment and Age Group
 
 ## Project files
-
+|S/N|               **File**              |                                   **Description**                                  |
+|:-:|:-----------------------------------:|:----------------------------------------------------------------------------------:|
+| 1 | customer_dataset.xlsx               | Cleaned dataset used for segmentation analysis                                     |
+| 2 | customer_segmentation.pbix          | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
+| 3 | customer_segmentation_dashboard.png | Screenshot of the final Power BI Dashboard                                         |
 
 
 ## 📒Project Notebook 
