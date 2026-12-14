@@ -54,57 +54,28 @@ A customer base can look stable while growth quietly stalls. This project profil
 | 6 | **Age**                  | Adults and Young Adults make up most customers                                               |
 | 7 | **Occupation vs income** | Engineers are the largest group. Traders have the highest average income but fewer customers |
 
-
-
-
-
-## 📈 Trends and Behavioural Patterns
-Customer acquisition **increased** steadily through the **mid-to-late 2010s,** **peaking** around **2019–2020,** before entering a **continuous five-year decline.** A single-year dip can reflect external disruption. However, a five-year downward trend indicates a structural acquisition challenge that requires deliberate intervention. While retention remains stable (supported by an average tenure of 4.96 years), weakening acquisition signals a structural issue in customer growth. 
-
-Regional analysis confirms a **consistent hierarchy:** Regionally, South records the highest customer count, followed by East and North, with West trailing all three. Importantly, the segment distribution is **uniform** across regions, the variation is driven by acquisition efficiency rather than market fit.
-
-Occupational analysis highlights a **behavioural divergence** between **income and engagement.** **Engineers** dominate **customer volume,** while **Traders,** despite having the **highest income levels,** account for fewer customers. This indicates that purchasing behaviour is more strongly influenced by occupational relevance than income alone.
-
-## 📊 Dashboard Development (Project Requirements)
-The following visualisations were developed in accordance with the project brief:
-- Customer Growth Timeline
-- Region with the Highest Customers
-- Age Group with the Highest Average Age
-- Professional Profile of Customers
-- Customer Distribution Across Gender
-- Customer Segment Distribution
-Interactive slicers were implemented for Region, Gender, Customer Segment, and Age Group to enable dynamic filtering and deeper exploration of patterns across customer dimensions.
-
-## ⭐ Exploratory Analysis (Beyond Project Requirements)
-In addition to the required visualisations, an exploratory analysis of income distribution was conducted to further understand the financial profile of customers across occupational groups.
-
-This extension was introduced independently to enhance behavioural interpretation of the dataset. The analysis revealed that income levels vary significantly across occupations, with Traders recording the highest average income despite lower customer volume compared to Engineers.
-
-This finding reinforces the insight that customer engagement is not solely driven by income level, but is more closely associated with occupational context and product relevance.
+## 📊Insights & Business Implications
+* **The decline is structural.** One weak year could be an outside shock, but five consecutive years of falling acquisition, while average tenure stays near five years, points to an acquisition problem, not a retention problem.
+* **West's gap is about volume.** Because the segment mix is the same across regions, the region is not attracting a different kind of customer. It is attracting fewer.
+* **Income does not drive who joins.** Traders earn the most but are outnumbered by Engineers, which suggests occupation and product relevance matter more than purchasing power.
 
 ## 💡Recommendations
-- **Reassess Private Segment Strategy**
-The Private segment remains consistently low at 9% across all regions, indicating a structural gap in positioning or product-market fit. A strategic review is required to determine whether this segment should be actively expanded or deprioritised.
+1. **Run a diagnostic on declining acquisition** by region, occupation and segment to find where new customers stopped arriving.
+2. **Review the Private segment strategy:** decide whether to grow it or deprioritiZe it, since it stays near 9% everywhere.
+3. **Retain Engineers** with loyalty and engagement programs, as they are the largest group.
+4. **Investigate why Traders are underrepresented** despite higher income (product fit and acquisition channels).
+5. **Lift West region acquisition,** where the gap is volume, not market fit.
+6. **Test premium offerings,** given the $114,400 average income, particularly for underrepresented segments.
 
-- **Strengthen Retention of Engineer Segment**
-Engineers represent the highest customer volume, indicating strong alignment between their professional context and the product offering. A targeted retention strategy should be implemented, including loyalty programs and behaviour-based engagement strategies.
+## 📊Dashboard Features
+- KPI cards for the four DAX measures
+- Customer growth timeline, customers by region, gender, segment and occupation, and age-group visuals
+- An extra income-by-occupation chart that goes beyond the project brief
+- Slicers for Region, Gender, Customer Segment and Age Group
 
-- **Investigate Income–Engagement Misalignment in Traders**
-Despite having the highest income levels, Traders account for fewer customers than Engineers. This suggests that engagement is driven more by occupational relevance than income, requiring further investigation into product fit and acquisition channels.
+## Project files
 
-- **Address Declining Customer Acquisition**
-Customer acquisition has declined steadily over five years despite stable retention. A structured diagnostic is required to identify breakdown points across region, occupation, and segment.
 
-- **Improve Performance in West Region**
-The West region consistently underperforms in customer volume despite having a similar segment distribution to other regions. This indicates an acquisition gap rather than a market mismatch.
-
-- **Explore Premium Offering Opportunities**
-With an average income of $114,400, there is clear potential for premium product offerings, particularly within underrepresented segments such as Private customers.
-
-## Conclusion
-This analysis provides a comprehensive understanding of customer structure, behaviour, and segmentation across 500 customers. The findings highlight a mature customer base, strong dependence on Retail and Corporate segments, and meaningful behavioural differences across occupations.
-
-Key strategic concerns include declining customer acquisition, underperformance of the Private segment, and the divergence between income levels and engagement across occupations. Addressing these areas presents clear opportunities to improve targeting, retention, and long-term customer value.
 
 ## 📒Project Notebook 
 - [**View Power BI Project File (.pbix)**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix) – Contains the full Power BI report including data model, DAX measures, and interactive visualisations _(Download and open in Power BI Desktop)._
