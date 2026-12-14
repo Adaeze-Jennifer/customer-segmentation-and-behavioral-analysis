@@ -67,6 +67,12 @@ A customer base can look stable while growth quietly stalls. This project profil
 5. **Lift West region acquisition,** where the gap is volume, not market fit.
 6. **Test premium offerings,** given the $114,400 average income, particularly for underrepresented segments.
 
+## Limitations
+>[!Note]
+>The dataset has 500 customers and no purchase or activity data, so "engagement" here means customer count, not usage.
+>If 2025 is a partial year, the latest drop in acquisition may be overstated.
+>Findings describe patterns in the data, not causes.
+
 ## 📊Dashboard Features
 - KPI cards for the four DAX measures
 - Customer growth timeline, customers by region, gender, segment and occupation, and age-group visuals
