@@ -84,6 +84,6 @@ A customer base can look stable while growth quietly stalls. This project profil
 
 [→ View Full Repository](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/tree/main) 
 
-[↑Back to Top](#top)
+[↑ Back to Top](#top)
   
 
