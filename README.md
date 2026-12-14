@@ -69,9 +69,11 @@ A customer base can look stable while growth quietly stalls. This project profil
 
 ## Limitations
 >[!Note]
->- The dataset has 500 customers and no purchase or activity data, so "engagement" here means customer count, not usage.
->- If 2025 is a partial year, the latest drop in acquisition may be overstated.
->- Findings describe patterns in the data, not causes.
+> The dataset has 500 customers and no purchase or activity data, so "engagement" here means customer count, not usage.
+>
+> If 2025 is a partial year, the latest drop in acquisition may be overstated.
+>
+> Findings describe patterns in the data, not causes.
 
 ## 📊Dashboard Features
 - KPI cards for the four DAX measures
