@@ -61,7 +61,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 
 ## 💡Recommendations
 1. **Run a diagnostic on declining acquisition** by region, occupation and segment to find where new customers stopped arriving.
-2. **Review the Private segment strategy:** decide whether to grow it or deprioritiZe it, since it stays near 9% everywhere.
+2. **Review the Private segment strategy:** decide whether to grow it or deprioritize it, since it stays near 9% everywhere.
 3. **Retain Engineers** with loyalty and engagement programs, as they are the largest group.
 4. **Investigate why Traders are underrepresented** despite higher income (product fit and acquisition channels).
 5. **Lift West region acquisition,** where the gap is volume, not market fit.
