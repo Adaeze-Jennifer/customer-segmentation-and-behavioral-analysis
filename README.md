@@ -11,9 +11,10 @@ A Power BI analysis of 500 customers by demographics, region, occupation, income
 - **Engineers are the largest customer group**, but **Traders earn the most** on average, so income alone does not explain who becomes a customer.
 
 ## 🛠Tools
-```Power BI``` (Power Query, DAX, data visualisation) and ```Excel``` (initial data inspection).
+```Power BI``` (Power Query, DAX, data visualisation) and
+```Excel``` (initial data inspection).
 
-## ❓Business problem
+## ❓Business Problem
 A customer base can look stable while growth quietly stalls. This project profiles the customers and answers three questions for the business:
 * Who are our customers, and which segments make up the base?
 * Where is growth coming from, and where is it slowing?
