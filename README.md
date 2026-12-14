@@ -71,18 +71,15 @@ A customer base can look stable while growth quietly stalls. This project profil
 - KPI cards for the four DAX measures
 - Customer growth timeline, customers by region, gender, segment and occupation, and age-group visuals
 - An extra income-by-occupation chart that goes beyond the project brief
-- Slicers for Region, Gender, Customer Segment and Age Group
+- Slicers for Region, Gender, Customer Segment and Age Group, powering an interactive dashboard
 
-## Project files
+## 📒Project files
 |S/N|               **File**              |                                   **Description**                                  |
-|:-:|:-----------------------------------:|:----------------------------------------------------------------------------------:|
+|:-:|:------------------------------------|:-----------------------------------------------------------------------------------|
 | 1 | customer_dataset.xlsx               | Cleaned dataset used for segmentation analysis                                     |
-| 2 | customer_segmentation.pbix          | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
-| 3 | customer_segmentation_dashboard.png | Screenshot of the final Power BI Dashboard                                         |
+| 2 | [**customer_segmentation.pbix)**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix)         | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
+| 3 |[**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) | Screenshot of the final Power BI Dashboard                                         |
 
-
-## 📒Project Notebook 
-- [**View Power BI Project File (.pbix)**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix) – Contains the full Power BI report including data model, DAX measures, and interactive visualisations _(Download and open in Power BI Desktop)._
-- [**Dashboard Preview**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) – Snapshot of the final interactive dashboard.
+## Project Notebook 
 - [**View Full Repository**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/tree/main) – Full documentation, insights, and project breakdown.
 - [_Back to Top_](#Customer_Segmentation_and_Behavioural_Analysis_Power_BI) - Project Overview and Documentation.
