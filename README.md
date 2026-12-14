@@ -1,4 +1,4 @@
-# 📊 Customer Segmentation and Behavioural Analysis Report | Power BI
+# 📊 Customer Segmentation and Behavioral Analysis | Power BI
 A Power BI analysis of 500 customers by demographics, region, occupation, income and tenure, built to show who the customers are, where growth is slowing and which segments to target.
 
 ![Dashboard](images/dashboard_screenshot.png)
@@ -24,7 +24,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 |         **Step**        |                                                                            **Details**                                                                           |
 |:------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Business&nbsp;case**     | Understand the customer base well enough to target marketing, improve retention and restart customer growth.                                                     |
-| **Stakeholders**        | Marketing (segment targeting and campaigns), Sales / Acquisition (regional growth), and Product / Strategy (offer design for underrepresented segments).         |
+| **Stakeholders**        | **Marketing** (segment targeting and campaigns), **Sales / Acquisition** (regional growth), and **Product / Strategy** (offer design for underrepresented segments).         |
 | **Measurement&nbsp;plan**| Track total customers, average age, average tenure and average income, plus customer counts by join year, region, segment, gender, age group and occupation.     |
 | **Data&nbsp;preparation**    | In Power Query: removed duplicates, handled missing or inconsistent values, corrected data types and renamed and reordered columns.                              |
 | **Feature&nbsp;engineering** | Created three columns: `Year` (from join date), `Tenure` (years as a customer) and `Age Group` (Youth, Young Adult, Adult, Senior).                                    |
