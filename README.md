@@ -3,54 +3,45 @@ A Power BI analysis of 500 customers by demographics, region, occupation, income
 
 ![Dashboard](images/dashboard_screenshot.png)
 
+## 📌Highlights
+- **Customer profile:** average age **46.28,** average tenure **4.96 years,** average income **$114,400,** a mature and established base.
+- **Growth has stalled:** customer acquisition peaked around **2019-2020,** then fell for five years in a row through 2025.
+- **Private segment is small everywhere:** Retail is 57.2% of customers, Corporate 33.8% and Private only **9%,** with the same pattern in every region.
+- **West trails the other regions** (South leads, then East and North), while the segment mix stays the same, so the gap is in acquisition volume, not customer type.
+- **Engineers are the largest customer group**, but **Traders earn the most** on average, so income alone does not explain who becomes a customer.
 
+## 🛠Tools
+```Power BI``` (Power Query, DAX, data visualisation) and ```Excel``` (initial data inspection).
 
+## ❓Business problem
+A customer base can look stable while growth quietly stalls. This project profiles the customers and answers three questions for the business:
+* Who are our customers, and which segments make up the base?
+* Where is growth coming from, and where is it slowing?
+* Which segments and regions should marketing target or fix first?
 
-
-
-
-
-
-
-
-
-
-
-## 🔍Overview
-The dataset contains 500 customer records spanning demographics, income, region, occupation, tenure, and segment classification. Data preparation was carried out in Power Query and included cleaning, transformation, and feature engineering. Three calculated columns (Year, Tenure, and Age Group) were created to support deeper analysis, alongside four DAX measures used for KPIs:
-- Total Customers
-- Average Age
-- Average Tenure
-- Average Income
-  
-A Power BI dashboard was developed with seven interactive visualisations across the report page. Slicers were added for Region, Gender, Customer Segment, and Age Group to enable dynamic filtering and comparative analysis.
-
-## 📊 Dashboard Preview
-A high-level overview of customer segmentation insights across key dimensions.
-
-
-
-## 📌Objectives
-- Analyse customer data and uncover patterns in demographics, income, tenure, and professional profiles
-- Segment customers into meaningful groups for targeted marketing and retention strategies
-- Evaluate customer growth trends over time using join date analysis
-- Assess regional distribution and identify high-value customer locations
-- Examine income and age patterns across different customer segments
-- Build an interactive Power BI dashboard for dynamic exploration of customer data
-
-## ❓Business Questions
-- How has customer growth evolved over time?
-- Which region has the highest number of customers?
-- What are the dominant customer segments within the dataset?
-- How are customers distributed across gender and age groups?
-- Which age group has the highest average age profile?
-- What is the average income and tenure of customers?
-- What professional groups make up the largest portion of the customer base?
-- Are there noticeable patterns between customer segment, income, and occupation?
+## 🔍Project scope & methodology
+|         **Step**        |                                                                            **Details**                                                                           |
+|:-----------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Business&nbsp;case**     | Understand the customer base well enough to target marketing, improve retention and restart customer growth.                                                     |
+| **Stakeholders**        | Marketing (segment targeting and campaigns), Sales / Acquisition (regional growth), and Product / Strategy (offer design for underrepresented segments).         |
+| **Measurement&nbsp;plan**| Track total customers, average age, average tenure and average income, plus customer counts by join year, region, segment, gender, age group and occupation.     |
+| **Data&nbsp;preparation**    | In Power Query: removed duplicates, handled missing or inconsistent values, corrected data types and renamed and reordered columns.                              |
+| **Feature&nbsp;engineering** | Created three columns: `Year` (from join date), `Tenure` (years as a customer) and `Age Group` (Youth, Young Adult, Adult, Senior).                                    |
+| **Data&nbsp;structure**    | One row per customer covering demographic, geographic, professional and financial fields.                                                                        |
+|**Analysis&nbsp;&amp;&nbsp;Visuals**  | Four DAX measures (Total Customers, Average Age, Average Tenure, Average Income), seven visuals, and slicers for Region, Gender, Customer Segment and Age Group. |
 
 ## 📚Dataset Description
-- **Source:** Customer Segmentation Dataset (2015–2025, 500 records)
-- **Columns:** CustomerID, Name, Gender, Age, Region, Occupation, Income, Customer_Segment, Join_Date, Tenure, Age Group, 
+* **Source:** Customer Segmentation Dataset, 500 customer records with join dates from 2015 to 2025. Add the source link here.
+* **Fields:** `CustomerID`, `Name, Gender`, `Age`, `Region`, `Occupation`, `Income`, `Customer_Segment` and `Join_Date`, plus the three columns created above.
+
+## Business questions answered
+- How has customer growth changed over time?
+- Which region has the most customers?
+- What are the main customer segments?
+- How are customers split by gender and age group?
+- What are the average income and tenure?
+- Which occupations make up most of the base, and how does income compare across them?
+
 
 ## 🛠Tools & Technologies Used
 - Microsoft Power BI (Power Query, DAX, Data Visualization)
