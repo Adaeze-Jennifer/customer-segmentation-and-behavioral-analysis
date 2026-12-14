@@ -86,9 +86,13 @@ A customer base can look stable while growth quietly stalls. This project profil
 | 2 | [**customer_segmentation.pbix**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix)         | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
 | 3 |[**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) | Screenshot of the final Power BI Dashboard                                         |
 
----
+### 👤 Contact & Connection
+> **Name** Adaeze Jennifer Onuigbo
+> 
+> **Role** Data Analyst & Business Intelligence Analyst
+> 
+> **Connect** [Email](mailto:adaezeonuigbo15@gmail.com) | [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) | [GitHub](https://github.com/Adaeze-Jennifer) |
 
-[→ View Full Repository](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/tree/main) 
 
 [↑ Back to Top](#top)
   
