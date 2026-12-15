@@ -35,7 +35,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 * **Source:** Customer Segmentation Dataset, 500 customer records with join dates from 2015 to 2025. Add the source link here.
 * **Fields:** `CustomerID`, `Name, Gender`, `Age`, `Region`, `Occupation`, `Income`, `Customer_Segment` and `Join_Date`, plus the three columns created above.
 
-## Business Questions Answered
+## ☑️Business Questions Answered
 - How has customer growth changed over time?
 - Which region has the most customers?
 - What are the main customer segments?
