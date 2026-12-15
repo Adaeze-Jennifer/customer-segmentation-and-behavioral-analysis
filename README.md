@@ -67,7 +67,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 5. **Lift West region acquisition,** where the gap is volume, not market fit.
 6. **Test premium offerings,** given the $114,400 average income, particularly for underrepresented segments.
 
-## Limitations
+## ⚠️Limitations
 >[!Note]
 > The dataset has 500 customers and no purchase or activity data, so "engagement" here means customer count, not usage.
 >
