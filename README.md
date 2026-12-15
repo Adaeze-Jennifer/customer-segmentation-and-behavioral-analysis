@@ -81,10 +81,21 @@ A customer base can look stable while growth quietly stalls. This project profil
 - An extra income-by-occupation chart that goes beyond the project brief
 - Slicers for Region, Gender, Customer Segment and Age Group, powering an interactive dashboard
 
+## Repository Structure
+
+```text
+├── images/
+│   └── customer_segmentation_dashboard.png   # Power BI dashboard screenshot
+├── project files/
+│   ├── customer_segmentation.pbix          # Interactive Power BI report file
+│   └── customer_segmentation_dataset.xlsx  # Cleaned source dataset
+└── README.md                               # Project documentation and insights
+```
+
 ## 📒Project files
 |S/N|               **File**              |                                   **Description**                                  |
 |:-:|:------------------------------------|:-----------------------------------------------------------------------------------|
-| 1 | [**customer_dataset.xlsx**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_dataset.xlsx)               | Cleaned dataset used for segmentation analysis                                     |
+| 1 | [**customer_segmentation_dataset.xlsx**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_dataset.xlsx)               | Cleaned dataset used for segmentation analysis                                     |
 | 2 | [**customer_segmentation.pbix**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix)         | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
 | 3 |[**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) | Screenshot of the final Power BI Dashboard                                         |
 
