@@ -92,13 +92,14 @@ A customer base can look stable while growth quietly stalls. This project profil
 └── README.md                               # Project documentation and insights
 ```
 
-## 📒Project files
-|               **File**              |                                   **Description**                                  |
-|:------------------------------------|:-----------------------------------------------------------------------------------|
-| [**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/images/customer_segmentation_dashboard.png) | Screenshot of the final Power BI Dashboard                                         |
-| [**customer_segmentation.pbix**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_segmentation.pbix)         | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
-| [**customer_segmentation_dataset.xlsx**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_segmentation_dataset.xlsx)               | Cleaned dataset used for segmentation analysis                                     |
-| **[README.md](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
+## 📒 Project files
+
+| File | Description |
+| :--- | :--- |
+| [**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/images/customer_segmentation_dashboard.png) | Screenshot of the final Power BI Dashboard. |
+| [**customer_segmentation.pbix**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_segmentation.pbix) | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop). |
+| [**customer_segmentation_dataset.xlsx**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_segmentation_dataset.xlsx) | Cleaned dataset used for segmentation analysis. |
+| [**README.md**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/README.md) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
