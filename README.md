@@ -31,7 +31,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 | **Data&nbsp;structure**    | One row per customer covering demographic, geographic, professional and financial fields.                                                                        |
 |**Analysis&nbsp;&amp;&nbsp;Visuals**  | Four DAX measures (Total Customers, Average Age, Average Tenure, Average Income), seven visuals, and slicers for Region, Gender, Customer Segment and Age Group. |
 
-## 📚Dataset Description
+## 📚Dataset
 * **Source:** Customer Segmentation Dataset, 500 customer records with join dates from 2015 to 2025. Add the source link here.
 * **Fields:** `CustomerID`, `Name, Gender`, `Age`, `Region`, `Occupation`, `Income`, `Customer_Segment` and `Join_Date`, plus the three columns created above.
 
