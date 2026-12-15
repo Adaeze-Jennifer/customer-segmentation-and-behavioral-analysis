@@ -95,9 +95,10 @@ A customer base can look stable while growth quietly stalls. This project profil
 ## 📒Project files
 |S/N|               **File**              |                                   **Description**                                  |
 |:-:|:------------------------------------|:-----------------------------------------------------------------------------------|
-| 1 | [**customer_segmentation_dataset.xlsx**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_dataset.xlsx)               | Cleaned dataset used for segmentation analysis                                     |
+| 1 | [**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) | Screenshot of the final Power BI Dashboard                                         |
 | 2 | [**customer_segmentation.pbix**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/project%20files/customer_segmentation.pbix)         | Power BI file with data model, DAX measures and visuals (open in Power BI Desktop) |
-| 3 |[**customer_segmentation_dashboard.png**](https://github.com/Adaeze-Jennifer/Customer_Segmentation_and_Behavioural_Analysis_Power_BI/blob/main/images/dashboard_screenshot.png) | Screenshot of the final Power BI Dashboard                                         |
+| 3 |[**customer_segmentation_dataset.xlsx**](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/project%20files/customer_dataset.xlsx)               | Cleaned dataset used for segmentation analysis                                     |
+| **[README.md](https://github.com/Adaeze-Jennifer/customer-segmentation-and-behavioral-analysis/blob/main/README.md)** | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
