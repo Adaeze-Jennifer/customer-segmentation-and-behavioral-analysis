@@ -81,7 +81,7 @@ A customer base can look stable while growth quietly stalls. This project profil
 - An extra income-by-occupation chart that goes beyond the project brief
 - Slicers for Region, Gender, Customer Segment and Age Group, powering an interactive dashboard
 
-## Repository Structure
+## 📂Repository Structure
 
 ```text
 ├── images/
